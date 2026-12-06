@@ -202,8 +202,8 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       '@cloudflare/workers-types':
-        specifier: 5.20261201.1
-        version: 5.20261201.1
+        specifier: 5.20261202.1
+        version: 5.20261202.1
       '@tailwindcss/vite':
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0))
@@ -312,8 +312,8 @@ packages:
   '@cloudflare/pages-plugin-vercel-og@0.1.2':
     resolution: {integrity: sha512-aWA2pHu1R2UbOJIcSASCuViyYVEhYkZ3tWTrTnr+yLosBfksOzjecHQkCkPv/jy75hGPrn1BbtsQR+oWVFkp1g==}
 
-  '@cloudflare/workers-types@5.20261201.1':
-    resolution: {integrity: sha512-L34Vr3QDacBmZY9nVxyqU/dj6XNgl/c+MduZDcxlwE9f4qH7uifcyIfDHmdekn6XFL0VMzpj6Z7QVnuFZ30pug==}
+  '@cloudflare/workers-types@5.20261202.1':
+    resolution: {integrity: sha512-bFux97sAXO2i2mECH8YoFmL2b4TH3+wDXL/4NWUNzLIKZr7SAVmcGUUHeuzPuZ1h9GiBxpQgguXuvFCJ2HvI6w==}
 
   '@iconify/react@6.0.4':
     resolution: {integrity: sha512-7nKd1eF52E1QGIl46eDWfMNPuTQHUxsXoK2Evgtu5jr386jCWTuWFLHM9vfsTNbUcKp+uq6ao+3skNUalDhH/w==}
@@ -1049,7 +1049,7 @@ snapshots:
 
   '@cloudflare/pages-plugin-vercel-og@0.1.2': {}
 
-  '@cloudflare/workers-types@5.20261201.1': {}
+  '@cloudflare/workers-types@5.20261202.1': {}
 
   '@iconify/react@6.0.4(react@19.3.1)':
     dependencies:
